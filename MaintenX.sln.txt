@@ -1,0 +1,6 @@
+MaintenX - Intelligent Predictive Maintenance & Monitoring System
+Project type: ASP.NET Core Web API + static dashboard
+Target framework: .NET 8
+Database: SQL Server (ADO.NET)
+Real-time: SignalR
+Charts: Chart.js
